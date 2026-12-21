@@ -1,0 +1,34 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Coverage and test reports
+.coverage
+htmlcov/
+coverage.xml
+
+# Runtime logs and temporary inspection outputs
+logs/
+*.log
+*.jsonl
+api_inspection_*.json
+
+# IDE / OS metadata
+.DS_Store
+Thumbs.db
